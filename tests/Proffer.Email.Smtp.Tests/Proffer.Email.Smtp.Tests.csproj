@@ -33,7 +33,7 @@
   <ItemGroup>
     <PackageReference Include="SmtpServer" Version="9.0.0" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="5.0.0" />
-    <PackageReference Include="Microsoft.AspNetCore.TestHost" Version="5.0.6" />
+    <PackageReference Include="Microsoft.AspNetCore.TestHost" Version="5.0.17" />
   </ItemGroup>
   
   <ItemGroup>
