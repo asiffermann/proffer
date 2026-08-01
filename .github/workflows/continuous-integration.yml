@@ -93,7 +93,7 @@ jobs:
         run: dotnet build --no-restore -c Release -p:Version=${{ needs.gitversion.outputs.fullSemVer }}
 
       - name: Install AzCopy
-        uses: kheiakiyama/install-azcopy-action@v1.0.3
+        uses: kheiakiyama/install-azcopy-action@v1.0.10
         with:
           version: v10
 
